@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <button class="add-book">New Book</button>
+    <form class="book-form" action="">
+        <div>
+            <label for="title" >Title<span aria-label="required">*</span> </label>
+            <input type="text" id="title" required>
+        </div>
+
+        <div>
+            <label for="Author">Author<span aria-label="required">*</span> </label>
+            <input type="text" id="author" required>
+        </div>
+
+        <div>
+            <label for="pagesCount">How many pages?<span aria-label="required">*</span> </label>
+            <input type="text" id="pagesCount" required>
+        </div>
+
+        <div>
+            <label>Already read? </label>
+            <input type="checkbox" name="hasRead" id="hasRead">
+        </div>
+
+        <button type="submit" class="submit-book">Add</button>
+    </form>
+</body>
+</html>
